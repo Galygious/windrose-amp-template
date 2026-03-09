@@ -1,0 +1,9 @@
+[
+  {
+    "DisplayName": "Custom Arguments",
+    "Description": "Additional command line arguments appended after -log",
+    "FieldName": "CustomArgs",
+    "DefaultValue": "",
+    "CommandLine": false
+  }
+]

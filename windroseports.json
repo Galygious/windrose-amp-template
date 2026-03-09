@@ -1,0 +1,9 @@
+[
+    {
+        "Protocol": "UDP",
+        "Port": "7779",
+        "Name": "Main Port",
+        "Description": "Primary AMP-managed port placeholder for the Windrose dedicated server",
+        "Ref": "ServerPort"
+    }
+]
